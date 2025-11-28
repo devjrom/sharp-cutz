@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Sora Variable', sans-serif;
+}
+
+@theme {
+  /******** BRAND COLORS *******/
+  --color-primary: #1A202C; /* Deep Navy */
+  --color-accent: #B79347; /* Gold */
+  --color-text-muted: #8B8383; /* Muted Gray */
+  --color-background: #F4F6FC; /* Soft Off-White */
+
+  /****** Optional Shades ******/
+  --color-primary-700: #03071D;
+  --color-accent-600: #957839;
+}
+
+/* ----------------- BUTTON COMPONENTS -------------- */
+.btn {
+  @apply font-sans px-4 py-2 rounded-md font-medium text-background transition-all duration-200 inline-flex items-center justify-center gap-2 cursor-pointer;
+}
+
+.btn-primary {
+  @apply bg-accent hover:bg-accent-600;
+}
+
+.btn-secondary {
+  @apply border-x-4 border-accent bg-accent-600/15 hover:bg-accent;
+}
+
+.btn-outline {
+  @apply border border-primary text-primary bg-transparent hover:bg-primary hover:text-white
+}
